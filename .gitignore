@@ -1,0 +1,32 @@
+# Python cache dan build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment dan secrets
+.env
+.env.*
+.venv/
+venv/
+ENV/
+
+# Temporary training checkpoints
+_tmp_indobert_cv/
+
+# OS dan editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Dokumen kerja internal (tidak diunggah ke repositori publik)
+CONTEXT.md
+docs/
