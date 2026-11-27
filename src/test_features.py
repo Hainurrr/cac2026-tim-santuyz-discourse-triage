@@ -24,7 +24,7 @@ from src.features import (
 from src.inference import apply_agitatif_threshold
 
 
-class TestAnggota2Pipeline(unittest.TestCase):
+class TestDiscourseTriagePipeline(unittest.TestCase):
     """Pengujian unit untuk memastikan tidak ada NaN/infinity, bebas leakage target/sampling_source, dan data valid."""
 
     def test_01_folder_structure(self) -> None:

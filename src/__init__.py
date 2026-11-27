@@ -1,1 +1,1 @@
-"""Paket modul preprocessing dan feature engineering untuk Anggota 2 (MLSC CAC 2026)."""
+"""Paket modul preprocessing, feature engineering, dan inferensi (TIM SANTUYZ - CAC 2026)."""

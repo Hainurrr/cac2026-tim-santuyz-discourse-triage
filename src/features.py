@@ -8,7 +8,7 @@ from sklearn.base import BaseEstimator, TransformerMixin
 
 from src.preprocessing import clean_text_expressive
 
-# Allowlist kolom input — kolom target/label dan sampling_source TIDAK PERNAH dibaca
+# Allowlist kolom input: kolom target/label dan sampling_source tidak pernah dibaca
 ALLOWED_METADATA_INPUT_COLUMNS: Tuple[str, ...] = ("comment", "author", "likes")
 FORBIDDEN_TARGET_COLUMNS = frozenset(
     {
@@ -26,7 +26,7 @@ FORBIDDEN_TARGET_COLUMNS = frozenset(
 )
 
 METADATA_FEATURE_COLUMNS: List[str] = [
-    # 8 fitur wajib CONTEXT.md (nama dipertahankan 100% konsisten)
+    # 8 fitur metadata inti (nama dipertahankan konsisten untuk pipeline TIM SANTUYZ)
     "word_count",
     "char_count",
     "upper_ratio",
