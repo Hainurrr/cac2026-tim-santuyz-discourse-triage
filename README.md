@@ -1,6 +1,6 @@
 # Pemetaan Diskursus dan Triase Peringatan Dini Komentar YouTube (SDG 16)
 
-Repositori pengumpulan lomba **CAC 2026** dengan tema **SDG 16 (Peace, Justice, and Strong Institutions)**. Proyek ini membangun sistem klasifikasi 4 kelas untuk memetakan kualitas diskursus publik dan memprioritaskan antrean triase komentar agitatif serta indikasi keraguan hoaks dengan pendekatan **Human-in-the-Loop** (bukan *auto-takedown*).
+Repositori pengumpulan lomba **CAC 2026** dengan tema **SDG 16 (Peace, Justice, and Strong Institutions)**. Proyek ini membangun sistem klasifikasi 4 kelas untuk memetakan kualitas diskursus publik dan memprioritaskan antrean triase komentar agitatif serta indikasi keraguan hoaks dengan pendekatan **Human-in-the-Loop**.
 
 ## Identitas Tim
 
